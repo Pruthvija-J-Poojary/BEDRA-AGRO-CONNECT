@@ -1,0 +1,1594 @@
+/* ============================================================
+   FARMER ADD PRODUCT PAGE
+   MATCHED WITH FARMER PRODUCTS PAGE
+   CLEAN CSS ICONS - NO EMOJIS
+============================================================ */
+
+.farmerAddProductPage {
+  min-height: 100vh;
+  display: flex;
+  background: #f6f8f3;
+  color: #243323;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.farmerAddProductPage * {
+  box-sizing: border-box;
+}
+
+/* ============================================================
+   SIDEBAR
+============================================================ */
+
+.farmerSidebar {
+  width: 310px;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 100;
+  padding: 28px 22px;
+  display: flex;
+  flex-direction: column;
+  background: #1e2d1d;
+  color: #ffffff;
+  box-shadow: 4px 0 18px rgba(0, 0, 0, 0.12);
+  overflow-y: auto;
+}
+
+/* ============================================================
+   LOGO
+============================================================ */
+
+.farmerLogo {
+  margin-bottom: 30px;
+  padding: 4px 10px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.farmerLogoIcon {
+  width: 42px;
+  height: 42px;
+  min-width: 42px;
+  border-radius: 10px;
+  background: #f1d990;
+  color: #1e2d1d;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.farmerLogoText {
+  display: flex;
+  flex-direction: column;
+}
+
+.farmerLogoText h2 {
+  margin: 0;
+  color: #f1d990;
+  font-size: 27px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.farmerLogoText span {
+  display: block;
+  margin-top: 5px;
+  color: #aeb8a8;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 4px;
+}
+
+/* ============================================================
+   FARMER PROFILE
+============================================================ */
+
+.farmerMiniProfile {
+  padding: 17px 15px;
+  margin-bottom: 30px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.farmerAvatar {
+  width: 45px;
+  height: 45px;
+  min-width: 45px;
+  border-radius: 50%;
+  background: #f1d990;
+  color: #1e2d1d;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.farmerMiniInfo {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.farmerMiniInfo h3 {
+  margin: 0;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 700;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.farmerMiniInfo p {
+  margin: 0;
+  color: #aeb8a8;
+  font-size: 14px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* ============================================================
+   NAVIGATION
+============================================================ */
+
+.farmerNavigation {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.navigationTitle {
+  margin: 0 0 10px 10px;
+  color: #84907f;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.farmerNavItem {
+  width: 100%;
+  min-height: 52px;
+  padding: 0 15px;
+  border: 0;
+  border-radius: 12px;
+  background: transparent;
+  color: #dce4d9;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  text-align: left;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 17px;
+  font-weight: 600;
+  transition:
+    background 0.25s ease,
+    color 0.25s ease;
+}
+
+.farmerNavItem:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+}
+
+/* Products active */
+
+.farmerNavigation .farmerNavItem:nth-of-type(2) {
+  background: #f1d990;
+  color: #1e2d1d;
+}
+
+.farmerNavIcon {
+  width: 25px;
+  min-width: 25px;
+  height: 25px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ============================================================
+   NAVIGATION ICONS
+============================================================ */
+
+/* Dashboard */
+
+.farmerNavIcon-dashboard::before {
+  content: "";
+  width: 17px;
+  height: 14px;
+  border: 2px solid currentColor;
+  border-radius: 3px;
+}
+
+/* Products */
+
+.farmerNavIcon-products::before {
+  content: "";
+  width: 17px;
+  height: 17px;
+  border: 2px solid currentColor;
+  border-radius: 3px;
+}
+
+.farmerNavIcon-products::after {
+  content: "";
+  width: 7px;
+  height: 2px;
+  background: currentColor;
+  position: absolute;
+}
+
+/* Orders */
+
+.farmerNavIcon-orders::before {
+  content: "";
+  width: 18px;
+  height: 14px;
+  border: 2px solid currentColor;
+  border-radius: 3px;
+}
+
+.farmerNavIcon-orders::after {
+  content: "";
+  width: 8px;
+  height: 2px;
+  background: currentColor;
+  position: absolute;
+}
+
+/* Revenue */
+
+.farmerNavIcon-revenue::before {
+  content: "";
+  width: 16px;
+  height: 16px;
+  border-left: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(-45deg);
+}
+
+/* Profile */
+
+.farmerNavIcon-profile::before {
+  content: "";
+  width: 17px;
+  height: 17px;
+  border: 2px solid currentColor;
+  border-radius: 50%;
+}
+
+.farmerNavIcon-profile::after {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border: 2px solid currentColor;
+  border-radius: 50%;
+  position: absolute;
+}
+
+/* ============================================================
+   SIDEBAR BOTTOM
+============================================================ */
+
+.sidebarBottom {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-top: 20px;
+}
+
+.helpItem {
+  color: #dce4d9;
+}
+
+.helpItem:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+}
+
+.helpIcon::before {
+  content: "?";
+  width: 20px;
+  height: 20px;
+  border: 2px solid currentColor;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+/* ============================================================
+   LOGOUT
+============================================================ */
+
+.logoutButton {
+  width: 100%;
+  min-height: 50px;
+  padding: 0 15px;
+  border: 0;
+  border-radius: 12px;
+  background: transparent;
+  color: #e5b5b5;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  text-align: left;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 600;
+  transition:
+    background 0.25s ease,
+    color 0.25s ease;
+}
+
+.logoutButton:hover {
+  background: rgba(190, 70, 70, 0.15);
+  color: #ffcdcd;
+}
+
+.logoutIcon {
+  width: 25px;
+  min-width: 25px;
+  height: 25px;
+  position: relative;
+}
+
+.logoutIcon::before {
+  content: "";
+  width: 13px;
+  height: 18px;
+  border: 2px solid currentColor;
+  border-right: 0;
+  border-radius: 4px 0 0 4px;
+  position: absolute;
+  left: 2px;
+  top: 3px;
+}
+
+.logoutIcon::after {
+  content: "→";
+  position: absolute;
+  right: -2px;
+  top: 1px;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+/* ============================================================
+   MAIN
+============================================================ */
+
+.farmerMain {
+  width: calc(100% - 310px);
+  min-height: 100vh;
+  margin-left: 310px;
+  padding: 45px 50px;
+}
+
+/* ============================================================
+   HEADER
+============================================================ */
+
+.farmerHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 25px;
+  margin-bottom: 32px;
+}
+
+.headerLeft {
+  min-width: 0;
+}
+
+.welcomeText {
+  margin: 0 0 8px;
+  color: #78906f;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.headerLeft h1 {
+  margin: 0 0 8px;
+  color: #243323;
+  font-size: 40px;
+  line-height: 1.15;
+  font-weight: 800;
+}
+
+.headerDescription {
+  display: block;
+  margin: 0;
+  color: #6d7969;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+.headerRight {
+  flex-shrink: 0;
+}
+
+.headerProfile {
+  min-width: 220px;
+  padding: 10px 14px;
+  border: 1px solid #dce4dc;
+  border-radius: 12px;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  cursor: pointer;
+  font-family: inherit;
+  text-align: left;
+  transition:
+    background 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.headerProfile:hover {
+  background: #f7faf6;
+  border-color: #c6d3c7;
+  box-shadow:
+    0 5px 15px rgba(38, 57, 32, 0.08);
+}
+
+.headerAvatar {
+  width: 43px;
+  height: 43px;
+  min-width: 43px;
+  border-radius: 50%;
+  background: #edf5e9;
+  color: #315b32;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.headerProfileInfo {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+}
+
+.headerProfileInfo strong {
+  color: #29452f;
+  font-size: 14px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.headerProfileInfo span {
+  color: #7b8678;
+  font-size: 12px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.profileArrow {
+  color: #6e7d6d;
+  font-size: 25px;
+  line-height: 1;
+}
+
+/* ============================================================
+   CONTENT
+============================================================ */
+
+.farmerContent {
+  width: 100%;
+}
+
+/* ============================================================
+   PAGE TITLE
+============================================================ */
+
+.pageTitleSection {
+  margin-bottom: 28px;
+}
+
+.sectionLabel {
+  display: block;
+  margin-bottom: 8px;
+  color: #78906f;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.pageTitleSection h2 {
+  margin: 0 0 8px;
+  color: #243323;
+  font-size: 30px;
+  line-height: 1.2;
+  font-weight: 800;
+}
+
+.pageTitleSection p {
+  margin: 0;
+  color: #6d7969;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* ============================================================
+   ADD PRODUCT GRID
+============================================================ */
+
+.addProductGrid {
+  display: grid;
+  grid-template-columns:
+    minmax(0, 1fr)
+    minmax(0, 1.15fr);
+  gap: 25px;
+  align-items: start;
+}
+
+/* ============================================================
+   COMMON CARDS
+============================================================ */
+
+.scannerCard,
+.productDetailsCard {
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow:
+    0 8px 25px rgba(38, 57, 32, 0.08);
+  overflow: hidden;
+}
+
+/* ============================================================
+   CARD HEADER
+============================================================ */
+
+.cardHeader {
+  min-height: 125px;
+  padding: 25px 28px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+  border-bottom: 1px solid #edf0ea;
+}
+
+.cardLabel {
+  display: block;
+  margin-bottom: 7px;
+  color: #78906f;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.7px;
+}
+
+.cardHeader h2 {
+  margin: 0 0 7px;
+  color: #243323;
+  font-size: 23px;
+  font-weight: 800;
+}
+
+.cardHeader p {
+  margin: 0;
+  color: #7a8576;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+/* ============================================================
+   CAMERA / DETAILS ICON
+============================================================ */
+
+.cameraIcon,
+.detailsIcon {
+  width: 48px;
+  height: 48px;
+  min-width: 48px;
+  border-radius: 12px;
+  background: #edf8ef;
+  color: #315b32;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+/* Camera */
+
+.cameraIcon::before {
+  content: "";
+  width: 23px;
+  height: 17px;
+  border: 2px solid currentColor;
+  border-radius: 4px;
+  position: absolute;
+}
+
+.cameraIcon::after {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border: 2px solid currentColor;
+  border-radius: 50%;
+  position: absolute;
+}
+
+/* Details */
+
+.detailsIcon::before {
+  content: "";
+  width: 21px;
+  height: 21px;
+  border: 2px solid currentColor;
+  border-radius: 50%;
+  position: absolute;
+}
+
+.detailsIcon::after {
+  content: "";
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: currentColor;
+  box-shadow:
+    0 -6px 0 currentColor,
+    0 6px 0 currentColor;
+  position: absolute;
+}
+
+/* ============================================================
+   CAMERA EMPTY
+============================================================ */
+
+.cameraEmpty {
+  min-height: 430px;
+  margin: 25px;
+  padding: 45px 25px;
+  border: 2px dashed #d4ded3;
+  border-radius: 16px;
+  background: #fafcf8;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.cameraEmptyIcon {
+  width: 82px;
+  height: 82px;
+  margin-bottom: 20px;
+  border-radius: 50%;
+  background: #edf8ef;
+  color: #315b32;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.cameraEmptyIcon::before {
+  content: "";
+  width: 34px;
+  height: 25px;
+  border: 3px solid currentColor;
+  border-radius: 5px;
+  position: absolute;
+}
+
+.cameraEmptyIcon::after {
+  content: "";
+  width: 10px;
+  height: 10px;
+  border: 3px solid currentColor;
+  border-radius: 50%;
+  position: absolute;
+}
+
+.cameraEmpty h3 {
+  margin: 0 0 8px;
+  color: #29452f;
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.cameraEmpty p {
+  max-width: 330px;
+  margin: 0 0 25px;
+  color: #7b8678;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* ============================================================
+   BUTTON ICONS
+============================================================ */
+
+.cameraButton,
+.captureButton,
+.retakeButton,
+.submitButton {
+  border-radius: 10px;
+  font-family: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition:
+    background 0.25s ease,
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.cameraButton {
+  min-height: 46px;
+  padding: 0 25px;
+  border: 0;
+  background: #315b32;
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  font-size: 15px;
+}
+
+.cameraButton:hover {
+  background: #2f7d32;
+  transform: translateY(-1px);
+  box-shadow:
+    0 6px 15px rgba(47, 125, 50, 0.18);
+}
+
+/* Camera button icon */
+
+.buttonCameraIcon,
+.buttonCaptureIcon {
+  width: 18px;
+  height: 14px;
+  border: 2px solid currentColor;
+  border-radius: 3px;
+  position: relative;
+}
+
+.buttonCameraIcon::after,
+.buttonCaptureIcon::after {
+  content: "";
+  width: 5px;
+  height: 5px;
+  border: 2px solid currentColor;
+  border-radius: 50%;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* ============================================================
+   CAMERA AREA
+============================================================ */
+
+.cameraArea {
+  padding: 25px;
+}
+
+.cameraVideo {
+  display: block;
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  border-radius: 14px;
+  background: #1e2d1d;
+  border: 1px solid #dce5dc;
+}
+
+.cameraControls {
+  display: flex;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.captureButton {
+  flex: 1;
+  min-height: 46px;
+  border: 0;
+  background: #315b32;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  font-size: 15px;
+}
+
+.captureButton:hover {
+  background: #2f7d32;
+}
+
+.cancelCameraButton {
+  min-height: 46px;
+  padding: 0 22px;
+  border: 1px solid #d5ded6;
+  border-radius: 10px;
+  background: #ffffff;
+  color: #38533e;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.cancelCameraButton:hover {
+  background: #f4f8f4;
+}
+
+/* ============================================================
+   CAPTURED IMAGE
+============================================================ */
+
+.capturedArea {
+  padding: 25px;
+}
+
+.imagePreviewWrapper {
+  width: 100%;
+  height: 430px;
+  position: relative;
+  overflow: hidden;
+  border-radius: 14px;
+  background: #f0f4ee;
+}
+
+.capturedImage {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.imageSuccessBadge {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  padding: 9px 13px;
+  border-radius: 9px;
+  background: #315b32;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.retakeButton {
+  width: 100%;
+  min-height: 46px;
+  margin-top: 15px;
+  border: 1px solid #d5ded6;
+  background: #ffffff;
+  color: #38533e;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  font-size: 15px;
+}
+
+.retakeButton:hover {
+  background: #f4f8f4;
+  border-color: #b8cbb9;
+}
+
+.retakeIcon {
+  width: 17px;
+  height: 17px;
+  border: 2px solid currentColor;
+  border-radius: 50%;
+  position: relative;
+}
+
+.retakeIcon::after {
+  content: "";
+  width: 5px;
+  height: 5px;
+  border-left: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  position: absolute;
+  left: -2px;
+  top: -1px;
+}
+
+/* ============================================================
+   CAMERA ERROR
+============================================================ */
+
+.cameraError {
+  margin: 0 25px 25px;
+  padding: 15px 18px;
+  border: 1px solid #ead7d7;
+  border-radius: 10px;
+  background: #fff5f5;
+  color: #a43c3c;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.errorIcon {
+  width: 17px;
+  height: 17px;
+  min-width: 17px;
+  margin-top: 1px;
+  border: 2px solid currentColor;
+  border-radius: 50%;
+  position: relative;
+}
+
+.errorIcon::after {
+  content: "!";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -53%);
+  font-size: 11px;
+  font-weight: 800;
+}
+
+/* ============================================================
+   HIDDEN CANVAS
+============================================================ */
+
+.hiddenCanvas {
+  display: none;
+}
+
+/* ============================================================
+   PRODUCT FORM
+============================================================ */
+
+.productForm {
+  padding: 25px 28px 30px;
+}
+
+.formGroup {
+  margin-bottom: 20px;
+}
+
+.formGroup label {
+  display: block;
+  margin-bottom: 8px;
+  color: #344332;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.formGroup input,
+.formGroup select {
+  width: 100%;
+  height: 47px;
+  padding: 0 14px;
+  border: 1px solid #d5ded6;
+  border-radius: 9px;
+  background: #ffffff;
+  color: #354332;
+  outline: none;
+  font-family: inherit;
+  font-size: 15px;
+  transition:
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.formGroup input::placeholder {
+  color: #9aa49a;
+}
+
+.formGroup input:hover,
+.formGroup select:hover {
+  border-color: #b9c9ba;
+}
+
+.formGroup input:focus,
+.formGroup select:focus {
+  border-color: #315b32;
+  box-shadow:
+    0 0 0 3px rgba(49, 91, 50, 0.1);
+}
+
+.formGroup input:disabled,
+.formGroup select:disabled {
+  background: #f3f5f2;
+  cursor: not-allowed;
+}
+
+/* ============================================================
+   PRICE + UNIT
+============================================================ */
+
+.formRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.inputWithSymbol {
+  position: relative;
+}
+
+.inputWithSymbol > span {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #315b32;
+  font-size: 15px;
+  font-weight: 800;
+  z-index: 2;
+}
+
+.inputWithSymbol input {
+  padding-left: 32px;
+}
+
+/* Remove number arrows */
+
+.formGroup input[type="number"]::-webkit-inner-spin-button,
+.formGroup input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.formGroup input[type="number"] {
+  appearance: textfield;
+  -moz-appearance: textfield;
+}
+
+/* ============================================================
+   FARMER INFORMATION
+============================================================ */
+
+.farmerInformationBox {
+  margin: 5px 0 20px;
+  padding: 20px;
+  border-radius: 14px;
+  background: #f7f9f5;
+  border: 1px solid #e1e8df;
+}
+
+.informationHeader {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #e3e9e2;
+}
+
+.farmerInfoIcon {
+  width: 31px;
+  height: 31px;
+  border-radius: 8px;
+  background: #e4f0e3;
+  color: #315b32;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.farmerInfoIcon::before {
+  content: "";
+  width: 9px;
+  height: 9px;
+  border: 2px solid currentColor;
+  border-radius: 50%;
+  position: absolute;
+  top: 5px;
+}
+
+.farmerInfoIcon::after {
+  content: "";
+  width: 15px;
+  height: 8px;
+  border: 2px solid currentColor;
+  border-radius: 9px 9px 4px 4px;
+  position: absolute;
+  bottom: 4px;
+}
+
+.informationHeader strong {
+  color: #29452f;
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.informationGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 17px;
+  padding-top: 17px;
+}
+
+.informationGrid > div {
+  min-width: 0;
+}
+
+.informationGrid span {
+  display: block;
+  margin-bottom: 5px;
+  color: #7a8576;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.informationGrid strong {
+  display: block;
+  color: #344332;
+  font-size: 14px;
+  font-weight: 700;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* ============================================================
+   APPROVAL NOTICE
+============================================================ */
+
+.approvalNotice {
+  margin-bottom: 20px;
+  padding: 18px;
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  border-left: 5px solid #f1d990;
+  border-radius: 12px;
+  background: #fffdf3;
+}
+
+.approvalIcon {
+  width: 32px;
+  height: 32px;
+  min-width: 32px;
+  border-radius: 8px;
+  background: #f8edbd;
+  color: #6f5a22;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.approvalIcon::before {
+  content: "";
+  width: 15px;
+  height: 18px;
+  border: 2px solid currentColor;
+  border-radius: 7px 7px 9px 9px;
+}
+
+.approvalIcon::after {
+  content: "✓";
+  position: absolute;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.approvalNotice strong {
+  display: block;
+  margin-bottom: 5px;
+  color: #5d4b1e;
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.approvalNotice p {
+  margin: 0;
+  color: #756433;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* ============================================================
+   ERROR / SUCCESS
+============================================================ */
+
+.formError,
+.formSuccess {
+  margin-bottom: 18px;
+  padding: 15px 17px;
+  border-radius: 10px;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 14px;
+  line-height: 1.5;
+  font-weight: 600;
+}
+
+.formError {
+  border: 1px solid #ead7d7;
+  background: #fff5f5;
+  color: #a43c3c;
+}
+
+.formSuccess {
+  border: 1px solid #cfe2d0;
+  background: #edf8ef;
+  color: #2f7038;
+}
+
+.successIcon {
+  width: 17px;
+  height: 17px;
+  min-width: 17px;
+  margin-top: 1px;
+  border: 2px solid currentColor;
+  border-radius: 50%;
+  position: relative;
+}
+
+.successIcon::after {
+  content: "✓";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -55%);
+  font-size: 10px;
+  font-weight: 800;
+}
+
+/* ============================================================
+   SUBMIT BUTTON
+============================================================ */
+
+.submitButton {
+  width: 100%;
+  min-height: 50px;
+  padding: 0 20px;
+  border: 0;
+  border-radius: 10px;
+  background: #315b32;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.submitButton:hover:not(:disabled) {
+  background: #2f7d32;
+  transform: translateY(-1px);
+  box-shadow:
+    0 6px 15px rgba(47, 125, 50, 0.18);
+}
+
+.submitButton:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+/* ============================================================
+   SUBMIT CHECK ICON
+============================================================ */
+
+.submitCheckIcon {
+  width: 18px;
+  height: 18px;
+  border: 2px solid currentColor;
+  border-radius: 50%;
+  position: relative;
+}
+
+.submitCheckIcon::after {
+  content: "✓";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -55%);
+  font-size: 11px;
+  font-weight: 800;
+}
+
+/* ============================================================
+   LOADING SPINNER
+============================================================ */
+
+.loadingSpinner {
+  width: 17px;
+  height: 17px;
+  border: 3px solid rgba(255, 255, 255, 0.35);
+  border-top-color: #ffffff;
+  border-radius: 50%;
+  animation:
+    farmerAddProductSpin
+    0.8s linear infinite;
+}
+
+@keyframes farmerAddProductSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ============================================================
+   RESPONSIVE - 1200px
+============================================================ */
+
+@media (max-width: 1200px) {
+  .farmerMain {
+    padding: 40px 35px;
+  }
+
+  .addProductGrid {
+    grid-template-columns:
+      minmax(0, 1fr)
+      minmax(0, 1fr);
+    gap: 20px;
+  }
+
+  .headerLeft h1 {
+    font-size: 36px;
+  }
+}
+
+/* ============================================================
+   RESPONSIVE - 1000px
+============================================================ */
+
+@media (max-width: 1000px) {
+  .farmerSidebar {
+    width: 235px;
+    padding: 25px 15px;
+  }
+
+  .farmerMain {
+    width: calc(100% - 235px);
+    margin-left: 235px;
+    padding: 35px 25px;
+  }
+
+  .farmerLogoText h2 {
+    font-size: 23px;
+  }
+
+  .farmerNavItem,
+  .farmerNavText {
+    font-size: 15px;
+  }
+
+  .addProductGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .scannerCard,
+  .productDetailsCard {
+    width: 100%;
+  }
+}
+
+/* ============================================================
+   RESPONSIVE - 750px
+============================================================ */
+
+@media (max-width: 750px) {
+  .farmerAddProductPage {
+    display: block;
+  }
+
+  .farmerSidebar {
+    position: relative;
+    width: 100%;
+    height: auto;
+    min-height: auto;
+    padding: 25px 18px;
+  }
+
+  .farmerNavigation {
+    display: grid;
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+    gap: 7px;
+  }
+
+  .navigationTitle {
+    grid-column: 1 / -1;
+  }
+
+  .sidebarBottom {
+    margin-top: 20px;
+  }
+
+  .farmerMain {
+    width: 100%;
+    margin-left: 0;
+    padding: 30px 18px;
+  }
+
+  .farmerHeader {
+    flex-direction: column;
+  }
+
+  .headerRight {
+    width: 100%;
+  }
+
+  .headerProfile {
+    width: 100%;
+  }
+
+  .cameraVideo {
+    height: 350px;
+  }
+
+  .imagePreviewWrapper {
+    height: 350px;
+  }
+}
+
+/* ============================================================
+   RESPONSIVE - 550px
+============================================================ */
+
+@media (max-width: 550px) {
+  .farmerMain {
+    padding: 27px 16px;
+  }
+
+  .farmerHeader {
+    margin-bottom: 25px;
+  }
+
+  .headerLeft h1 {
+    font-size: 30px;
+  }
+
+  .headerDescription {
+    font-size: 15px;
+  }
+
+  .pageTitleSection h2 {
+    font-size: 26px;
+  }
+
+  .pageTitleSection p {
+    font-size: 14px;
+  }
+
+  .cardHeader {
+    padding: 21px;
+  }
+
+  .cardHeader h2 {
+    font-size: 21px;
+  }
+
+  .cardHeader p {
+    font-size: 14px;
+  }
+
+  .cameraEmpty {
+    margin: 20px;
+    min-height: 350px;
+    padding: 30px 20px;
+  }
+
+  .cameraArea,
+  .capturedArea {
+    padding: 20px;
+  }
+
+  .cameraVideo,
+  .imagePreviewWrapper {
+    height: 320px;
+  }
+
+  .productForm {
+    padding: 21px;
+  }
+
+  .formRow {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .informationGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ============================================================
+   RESPONSIVE - 420px
+============================================================ */
+
+@media (max-width: 420px) {
+  .farmerSidebar {
+    padding: 22px 14px;
+  }
+
+  .farmerNavigation {
+    grid-template-columns: 1fr;
+  }
+
+  .navigationTitle {
+    grid-column: auto;
+  }
+
+  .farmerMain {
+    padding: 24px 14px;
+  }
+
+  .farmerLogoText h2 {
+    font-size: 21px;
+  }
+
+  .headerLeft h1 {
+    font-size: 27px;
+  }
+
+  .pageTitleSection h2 {
+    font-size: 23px;
+  }
+
+  .cardHeader {
+    padding: 18px;
+  }
+
+  .cameraEmpty {
+    margin: 18px;
+  }
+
+  .cameraButton {
+    width: 100%;
+  }
+
+  .cameraControls {
+    flex-direction: column;
+  }
+
+  .captureButton,
+  .cancelCameraButton {
+    width: 100%;
+  }
+
+  .cameraVideo,
+  .imagePreviewWrapper {
+    height: 280px;
+  }
+
+  .productForm {
+    padding: 18px;
+  }
+
+  .farmerInformationBox {
+    padding: 16px;
+  }
+
+  .approvalNotice {
+    padding: 15px;
+  }
+}

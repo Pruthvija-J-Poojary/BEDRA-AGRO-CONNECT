@@ -1,0 +1,1484 @@
+/* ============================================================
+   BEDRA ARGO CONNECT
+   FARMER LOGIN / REGISTER
+   SCOPED CSS
+   ============================================================ */
+
+
+/* ============================================================
+   PAGE
+   ============================================================ */
+
+.farmer-page {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+
+  background:
+    linear-gradient(
+      135deg,
+      #f8f5ed 0%,
+      #f1ecdf 50%,
+      #e9e3d5 100%
+    );
+
+  color: #243528;
+
+  font-family:
+    Inter,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Arial,
+    sans-serif;
+}
+
+
+/* ============================================================
+   HEADER
+   ============================================================ */
+
+.farmer-page .farmer-navbar {
+  width: 100%;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+
+  background: rgba(255, 255, 255, 0.96);
+
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+
+  border-bottom: 1px solid
+    rgba(42, 68, 47, 0.08);
+
+  box-shadow:
+    0 5px 25px
+    rgba(30, 55, 35, 0.06);
+}
+
+.farmer-page .navbar-inner {
+  width: min(1250px, calc(100% - 50px));
+  min-height: 76px;
+
+  margin: 0 auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 30px;
+}
+
+
+/* ============================================================
+   LOGO
+   ============================================================ */
+
+.farmer-page .farmer-logo {
+  display: flex;
+  align-items: center;
+
+  gap: 11px;
+
+  padding: 0;
+
+  border: none;
+  background: transparent;
+
+  color: #25482e;
+
+  cursor: pointer;
+
+  font-family: inherit;
+  text-align: left;
+}
+
+.farmer-page .logo-icon {
+  width: 43px;
+  height: 43px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 13px;
+
+  background:
+    linear-gradient(
+      145deg,
+      #e8f4e5,
+      #d8ead4
+    );
+
+  font-size: 24px;
+
+  box-shadow:
+    0 4px 12px
+    rgba(48, 93, 56, 0.1);
+}
+
+.farmer-page .logo-text {
+  display: flex;
+  flex-direction: column;
+
+  line-height: 1.1;
+}
+
+.farmer-page .logo-text strong {
+  color: #25482e;
+
+  font-size: 17px;
+  font-weight: 800;
+
+  letter-spacing: -0.3px;
+}
+
+.farmer-page .logo-text span {
+  margin-top: 3px;
+
+  color: #7c887d;
+
+  font-size: 10px;
+  font-weight: 600;
+
+  letter-spacing: 1.1px;
+  text-transform: uppercase;
+}
+
+
+/* ============================================================
+   NAVIGATION
+   ============================================================ */
+
+.farmer-page .farmer-nav-links {
+  display: flex;
+  align-items: center;
+
+  gap: 34px;
+}
+
+.farmer-page .farmer-nav-links button {
+  position: relative;
+
+  padding: 27px 0;
+
+  border: none;
+  background: transparent;
+
+  color: #58645a;
+
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 650;
+
+  cursor: pointer;
+
+  transition:
+    color 0.25s ease;
+}
+
+.farmer-page .farmer-nav-links button::after {
+  content: "";
+
+  position: absolute;
+
+  left: 0;
+  right: 0;
+  bottom: 18px;
+
+  height: 2px;
+
+  border-radius: 2px;
+
+  background: #315d38;
+
+  transform: scaleX(0);
+
+  transform-origin: center;
+
+  transition:
+    transform 0.25s ease;
+}
+
+.farmer-page .farmer-nav-links button:hover {
+  color: #315d38;
+}
+
+.farmer-page .farmer-nav-links button:hover::after {
+  transform: scaleX(1);
+}
+
+
+/* ============================================================
+   SHOP BUTTON
+   ============================================================ */
+
+.farmer-page .shop-button {
+  display: flex;
+  align-items: center;
+
+  gap: 9px;
+
+  border: none;
+  border-radius: 9px;
+
+  padding: 12px 18px;
+
+  background: #315d38;
+  color: #ffffff;
+
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 750;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 5px 15px
+    rgba(49, 93, 56, 0.18);
+
+  transition:
+    background 0.25s ease,
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.farmer-page .shop-button:hover {
+  background: #244b2c;
+
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 9px 20px
+    rgba(49, 93, 56, 0.25);
+}
+
+.farmer-page .shop-arrow {
+  font-size: 16px;
+
+  transition:
+    transform 0.25s ease;
+}
+
+.farmer-page .shop-button:hover .shop-arrow {
+  transform: translateX(3px);
+}
+
+
+/* ============================================================
+   MAIN CARD
+   ============================================================ */
+
+.farmer-page .farmer-main {
+  width: min(1150px, calc(100% - 50px));
+
+  margin: 42px auto;
+
+  display: grid;
+
+  grid-template-columns:
+    0.95fr
+    1.05fr;
+
+  overflow: hidden;
+
+  border: 1px solid
+    rgba(45, 68, 48, 0.08);
+
+  border-radius: 20px;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 25px 65px
+    rgba(35, 55, 39, 0.13);
+}
+
+
+/* ============================================================
+   LEFT PANEL
+   ============================================================ */
+
+.farmer-page .farmer-left {
+  position: relative;
+
+  min-height: 625px;
+
+  overflow: hidden;
+
+  display: flex;
+  flex-direction: column;
+
+  justify-content: space-between;
+
+  padding: 58px 52px 35px;
+
+  background:
+    radial-gradient(
+      circle at 85% 12%,
+      rgba(159, 184, 129, 0.18),
+      transparent 28%
+    ),
+    linear-gradient(
+      145deg,
+      #2c5434 0%,
+      #21462a 55%,
+      #193b22 100%
+    );
+
+  color: #ffffff;
+}
+
+
+/* ============================================================
+   LEFT DECORATION
+   ============================================================ */
+
+.farmer-page .left-pattern {
+  position: absolute;
+
+  width: 350px;
+  height: 350px;
+
+  right: -180px;
+  top: 70px;
+
+  border: 1px solid
+    rgba(255, 255, 255, 0.06);
+
+  border-radius: 50%;
+
+  box-shadow:
+    0 0 0 45px
+    rgba(255, 255, 255, 0.015),
+
+    0 0 0 90px
+    rgba(255, 255, 255, 0.01);
+}
+
+
+/* ============================================================
+   LEFT CONTENT
+   ============================================================ */
+
+.farmer-page .left-content {
+  position: relative;
+  z-index: 2;
+
+  max-width: 520px;
+}
+
+
+/* ============================================================
+   BRAND
+   ============================================================ */
+
+.farmer-page .brand-small {
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+
+  margin-bottom: 55px;
+
+  color: #f1dca2;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  letter-spacing: 0.2px;
+}
+
+.farmer-page .brand-leaf {
+  width: 31px;
+  height: 31px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid
+    rgba(241, 220, 162, 0.45);
+
+  border-radius: 9px;
+
+  font-size: 15px;
+
+  background:
+    rgba(255, 255, 255, 0.04);
+}
+
+
+/* ============================================================
+   EYEBROW
+   ============================================================ */
+
+.farmer-page .eyebrow-wrapper {
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+
+  margin-bottom: 15px;
+}
+
+.farmer-page .eyebrow-line {
+  width: 28px;
+  height: 2px;
+
+  border-radius: 2px;
+
+  background: #e7d18c;
+}
+
+.farmer-page .eyebrow {
+  color: #e7d18c;
+
+  font-size: 10px;
+  font-weight: 800;
+
+  letter-spacing: 2.3px;
+}
+
+
+/* ============================================================
+   LEFT HEADING
+   ============================================================ */
+
+.farmer-page .farmer-left h1 {
+  margin: 0 0 23px;
+
+  color: #ffffff;
+
+  font-size:
+    clamp(39px, 4vw, 58px);
+
+  line-height: 1.07;
+
+  font-weight: 750;
+
+  letter-spacing: -2px;
+}
+
+.farmer-page .farmer-left h1 span {
+  color: #e8d397;
+}
+
+
+/* ============================================================
+   DESCRIPTION
+   ============================================================ */
+
+.farmer-page .left-description {
+  max-width: 465px;
+
+  margin: 0;
+
+  color:
+    rgba(255, 255, 255, 0.72);
+
+  font-size: 14px;
+
+  line-height: 1.75;
+}
+
+
+/* ============================================================
+   FEATURES
+   ============================================================ */
+
+.farmer-page .left-features {
+  margin-top: 35px;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 13px;
+}
+
+.farmer-page .feature-item {
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+
+  color:
+    rgba(255, 255, 255, 0.78);
+
+  font-size: 12px;
+}
+
+.farmer-page .feature-icon {
+  width: 22px;
+  height: 22px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background:
+    rgba(231, 209, 140, 0.14);
+
+  color: #e8d397;
+
+  font-size: 12px;
+  font-weight: 800;
+}
+
+
+/* ============================================================
+   BOTTOM DECORATION
+   ============================================================ */
+
+.farmer-page .left-bottom {
+  position: relative;
+
+  z-index: 2;
+
+  font-size: 58px;
+
+  opacity: 0.9;
+
+  animation:
+    farmerGentleSway
+    5s ease-in-out infinite;
+}
+
+@keyframes farmerGentleSway {
+  0%,
+  100% {
+    transform: rotate(-2deg);
+  }
+
+  50% {
+    transform: rotate(2deg);
+  }
+}
+
+
+/* ============================================================
+   RIGHT PANEL
+   ============================================================ */
+
+.farmer-page .farmer-right {
+  min-width: 0;
+
+  padding: 42px 54px 45px;
+
+  background: #ffffff;
+}
+
+
+/* ============================================================
+   AUTH TABS
+   ============================================================ */
+
+.farmer-page .auth-switch {
+  width: 100%;
+
+  display: grid;
+
+  grid-template-columns:
+    1fr 1fr;
+
+  margin-bottom: 37px;
+
+  border-bottom: 1px solid #e6e9e5;
+}
+
+.farmer-page .auth-switch button {
+  position: relative;
+
+  border: none;
+
+  padding: 13px 8px;
+
+  background: transparent;
+
+  color: #9aa19b;
+
+  font-family: inherit;
+
+  font-size: 13px;
+  font-weight: 750;
+
+  cursor: pointer;
+
+  transition:
+    color 0.25s ease;
+}
+
+.farmer-page .auth-switch button:hover {
+  color: #315d38;
+}
+
+.farmer-page .auth-switch button.active-tab {
+  color: #315d38;
+}
+
+.farmer-page .auth-switch button.active-tab::after {
+  content: "";
+
+  position: absolute;
+
+  left: 10%;
+  right: 10%;
+  bottom: -1px;
+
+  height: 3px;
+
+  border-radius:
+    4px 4px 0 0;
+
+  background: #315d38;
+}
+
+
+/* ============================================================
+   AUTH CONTAINER
+   ============================================================ */
+
+.farmer-page .auth-container {
+  width: 100%;
+
+  max-width: 500px;
+
+  margin: 0 auto;
+}
+
+.farmer-page .register-container {
+  max-width: 540px;
+}
+
+
+/* ============================================================
+   AUTH HEADING
+   ============================================================ */
+
+.farmer-page .auth-heading {
+  display: flex;
+  align-items: flex-start;
+
+  gap: 13px;
+
+  margin-bottom: 26px;
+}
+
+.farmer-page .auth-icon {
+  width: 40px;
+  height: 40px;
+
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 11px;
+
+  background: #eef6eb;
+
+  font-size: 19px;
+}
+
+.farmer-page .auth-container h2 {
+  margin: 0 0 5px;
+
+  color: #25382a;
+
+  font-size: 28px;
+
+  line-height: 1.2;
+
+  font-weight: 750;
+
+  letter-spacing: -0.7px;
+}
+
+.farmer-page .auth-description {
+  margin: 0;
+
+  color: #7b837c;
+
+  font-size: 12px;
+
+  line-height: 1.6;
+}
+
+
+/* ============================================================
+   ALERTS
+   ============================================================ */
+
+.farmer-page .error-message,
+.farmer-page .success-message {
+  width: 100%;
+
+  margin-bottom: 18px;
+
+  padding: 11px 13px;
+
+  border-radius: 8px;
+
+  font-size: 12px;
+
+  line-height: 1.5;
+}
+
+.farmer-page .error-message {
+  color: #a32929;
+
+  background: #fff2f2;
+
+  border: 1px solid #f0cdcd;
+}
+
+.farmer-page .success-message {
+  color: #246a38;
+
+  background: #edf9ef;
+
+  border: 1px solid #c5e4ca;
+}
+
+
+/* ============================================================
+   FORM
+   ============================================================ */
+
+.farmer-page .auth-form {
+  display: flex;
+  flex-direction: column;
+
+  gap: 16px;
+}
+
+.farmer-page .form-group {
+  display: flex;
+  flex-direction: column;
+
+  gap: 7px;
+}
+
+.farmer-page .form-group label {
+  color: #39453c;
+
+  font-size: 12px;
+  font-weight: 750;
+}
+
+.farmer-page .form-group input {
+  width: 100%;
+  height: 45px;
+
+  padding: 0 13px;
+
+  border: 1px solid #d9ded9;
+
+  border-radius: 8px;
+
+  outline: none;
+
+  background: #ffffff;
+
+  color: #25382a;
+
+  font-family: inherit;
+
+  font-size: 13px;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease;
+}
+
+.farmer-page .form-group input::placeholder {
+  color: #a5aca6;
+}
+
+.farmer-page .form-group input:hover {
+  border-color: #bec9c0;
+}
+
+.farmer-page .form-group input:focus {
+  border-color: #4b7652;
+
+  background: #fcfdfc;
+
+  box-shadow:
+    0 0 0 3px
+    rgba(75, 118, 82, 0.1);
+}
+
+
+/* ============================================================
+   TWO COLUMN FORM
+   ============================================================ */
+
+.farmer-page .two-column {
+  display: grid;
+
+  grid-template-columns:
+    1fr 1fr;
+
+  gap: 13px;
+}
+
+
+/* ============================================================
+   TERMS
+   ============================================================ */
+
+.farmer-page .terms {
+  margin: -2px 0 0;
+
+  color: #8b928c;
+
+  font-size: 10px;
+
+  line-height: 1.55;
+}
+
+
+/* ============================================================
+   SUBMIT BUTTON
+   ============================================================ */
+
+.farmer-page .submit-button {
+  width: 100%;
+
+  min-height: 46px;
+
+  border: none;
+
+  border-radius: 8px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #386841,
+      #2b5633
+    );
+
+  color: #ffffff;
+
+  font-family: inherit;
+
+  font-size: 13px;
+
+  font-weight: 750;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 6px 16px
+    rgba(49, 93, 56, 0.17);
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.25s ease,
+    background 0.25s ease;
+}
+
+.farmer-page .submit-button:hover:not(:disabled) {
+  background:
+    linear-gradient(
+      135deg,
+      #315d38,
+      #244b2c
+    );
+
+  transform: translateY(-1px);
+
+  box-shadow:
+    0 9px 21px
+    rgba(49, 93, 56, 0.23);
+}
+
+.farmer-page .submit-button:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.farmer-page .submit-button:disabled {
+  background: #9cac9e;
+
+  cursor: not-allowed;
+
+  box-shadow: none;
+}
+
+
+/* ============================================================
+   SWITCH TEXT
+   ============================================================ */
+
+.farmer-page .switch-text {
+  margin: 22px 0 0;
+
+  text-align: center;
+
+  color: #858d86;
+
+  font-size: 12px;
+}
+
+.farmer-page .switch-text button {
+  margin-left: 5px;
+
+  padding: 0;
+
+  border: none;
+
+  background: transparent;
+
+  color: #315d38;
+
+  font-family: inherit;
+
+  font-size: 12px;
+
+  font-weight: 750;
+
+  cursor: pointer;
+}
+
+.farmer-page .switch-text button:hover {
+  text-decoration: underline;
+}
+
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+
+.farmer-page .farmer-footer {
+  width: 100%;
+
+  margin-top: auto;
+
+  background: #1c3421;
+
+  color: #ffffff;
+}
+
+.farmer-page .footer-inner {
+  width: min(1250px, calc(100% - 50px));
+
+  min-height: 88px;
+
+  margin: 0 auto;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  gap: 25px;
+}
+
+
+/* ============================================================
+   FOOTER LOGO
+   ============================================================ */
+
+.farmer-page .footer-logo {
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+}
+
+.farmer-page .footer-logo > span {
+  width: 35px;
+  height: 35px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 9px;
+
+  background:
+    rgba(255, 255, 255, 0.08);
+
+  font-size: 18px;
+}
+
+.farmer-page .footer-logo div {
+  display: flex;
+  flex-direction: column;
+
+  gap: 3px;
+}
+
+.farmer-page .footer-logo strong {
+  color: #ffffff;
+
+  font-size: 12px;
+
+  font-weight: 750;
+}
+
+.farmer-page .footer-logo small {
+  color:
+    rgba(255, 255, 255, 0.48);
+
+  font-size: 9px;
+}
+
+
+/* ============================================================
+   FOOTER LINKS
+   ============================================================ */
+
+.farmer-page .footer-links {
+  display: flex;
+  align-items: center;
+
+  gap: 23px;
+}
+
+.farmer-page .footer-links button {
+  padding: 0;
+
+  border: none;
+
+  background: transparent;
+
+  color:
+    rgba(255, 255, 255, 0.62);
+
+  font-family: inherit;
+
+  font-size: 11px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition:
+    color 0.2s ease;
+}
+
+.farmer-page .footer-links button:hover {
+  color: #e8d397;
+}
+
+
+/* ============================================================
+   COPYRIGHT
+   ============================================================ */
+
+.farmer-page .footer-copy {
+  margin: 0;
+
+  color:
+    rgba(255, 255, 255, 0.4);
+
+  font-size: 10px;
+
+  white-space: nowrap;
+}
+
+
+/* ============================================================
+   CHAT BUTTON
+   ============================================================ */
+
+.farmer-page .chat-button {
+  position: fixed;
+
+  right: 25px;
+  bottom: 25px;
+
+  width: 53px;
+  height: 53px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: none;
+
+  border-radius: 50%;
+
+  background: #315d38;
+
+  color: #ffffff;
+
+  font-size: 21px;
+
+  cursor: pointer;
+
+  z-index: 150;
+
+  box-shadow:
+    0 10px 25px
+    rgba(38, 75, 43, 0.28);
+
+  transition:
+    transform 0.25s ease,
+    background 0.25s ease;
+}
+
+.farmer-page .chat-button:hover {
+  background: #244b2c;
+
+  transform:
+    translateY(-4px)
+    scale(1.03);
+}
+
+
+/* ============================================================
+   TABLET
+   ============================================================ */
+
+@media (max-width: 1000px) {
+
+  .farmer-page .navbar-inner {
+    width: calc(100% - 35px);
+  }
+
+  .farmer-page .farmer-nav-links {
+    gap: 20px;
+  }
+
+  .farmer-page .farmer-main {
+    width: min(900px, calc(100% - 35px));
+
+    margin: 30px auto;
+
+    grid-template-columns:
+      1fr 1fr;
+  }
+
+  .farmer-page .farmer-left {
+    min-height: 590px;
+
+    padding:
+      45px
+      38px
+      30px;
+  }
+
+  .farmer-page .farmer-left h1 {
+    font-size: 45px;
+  }
+
+  .farmer-page .farmer-right {
+    padding: 38px 35px;
+  }
+
+  .farmer-page .footer-inner {
+    width: calc(100% - 35px);
+  }
+}
+
+
+/* ============================================================
+   MOBILE
+   ============================================================ */
+
+@media (max-width: 700px) {
+
+  .farmer-page .navbar-inner {
+    width: calc(100% - 30px);
+
+    min-height: 68px;
+
+    flex-wrap: wrap;
+
+    padding: 10px 0;
+
+    gap: 12px;
+  }
+
+  .farmer-page .farmer-logo {
+    flex: 1;
+  }
+
+  .farmer-page .logo-icon {
+    width: 38px;
+    height: 38px;
+
+    font-size: 21px;
+  }
+
+  .farmer-page .logo-text strong {
+    font-size: 15px;
+  }
+
+  .farmer-page .logo-text span {
+    font-size: 8px;
+  }
+
+  .farmer-page .shop-button {
+    padding: 10px 13px;
+
+    font-size: 11px;
+  }
+
+  .farmer-page .farmer-nav-links {
+    order: 3;
+
+    width: 100%;
+
+    justify-content: center;
+
+    gap: 19px;
+  }
+
+  .farmer-page .farmer-nav-links button {
+    padding: 7px 0;
+
+    font-size: 11px;
+  }
+
+  .farmer-page .farmer-nav-links button::after {
+    bottom: 1px;
+  }
+
+
+  /* Main */
+
+  .farmer-page .farmer-main {
+    width: calc(100% - 22px);
+
+    display: block;
+
+    margin: 20px auto;
+
+    border-radius: 15px;
+  }
+
+
+  /* Left */
+
+  .farmer-page .farmer-left {
+    min-height: 390px;
+
+    padding:
+      38px
+      25px
+      28px;
+  }
+
+  .farmer-page .brand-small {
+    margin-bottom: 35px;
+  }
+
+  .farmer-page .farmer-left h1 {
+    font-size: 37px;
+
+    letter-spacing: -1.5px;
+  }
+
+  .farmer-page .left-description {
+    font-size: 13px;
+  }
+
+  .farmer-page .left-features {
+    margin-top: 25px;
+
+    gap: 10px;
+  }
+
+  .farmer-page .feature-item {
+    font-size: 11px;
+  }
+
+  .farmer-page .left-bottom {
+    position: absolute;
+
+    right: 20px;
+    bottom: 12px;
+
+    font-size: 48px;
+  }
+
+
+  /* Right */
+
+  .farmer-page .farmer-right {
+    padding:
+      30px
+      22px
+      35px;
+  }
+
+  .farmer-page .auth-switch {
+    margin-bottom: 30px;
+  }
+
+  .farmer-page .auth-heading {
+    margin-bottom: 22px;
+  }
+
+  .farmer-page .auth-container h2 {
+    font-size: 25px;
+  }
+
+  .farmer-page .two-column {
+    grid-template-columns: 1fr;
+
+    gap: 16px;
+  }
+
+
+  /* Footer */
+
+  .farmer-page .footer-inner {
+    width: calc(100% - 30px);
+
+    min-height: auto;
+
+    padding: 25px 0;
+
+    flex-direction: column;
+
+    text-align: center;
+
+    gap: 18px;
+  }
+
+  .farmer-page .footer-links {
+    flex-wrap: wrap;
+
+    justify-content: center;
+
+    gap: 12px 18px;
+  }
+
+  .farmer-page .footer-copy {
+    white-space: normal;
+
+    line-height: 1.5;
+  }
+
+
+  /* Chat */
+
+  .farmer-page .chat-button {
+    width: 50px;
+    height: 50px;
+
+    right: 16px;
+    bottom: 16px;
+
+    font-size: 19px;
+  }
+}
+
+
+/* ============================================================
+   SMALL MOBILE
+   ============================================================ */
+
+@media (max-width: 420px) {
+
+  .farmer-page .navbar-inner {
+    width: calc(100% - 20px);
+  }
+
+  .farmer-page .logo-text strong {
+    font-size: 14px;
+  }
+
+  .farmer-page .shop-button {
+    padding: 9px 11px;
+  }
+
+  .farmer-page .shop-arrow {
+    display: none;
+  }
+
+  .farmer-page .farmer-nav-links {
+    gap: 12px;
+  }
+
+  .farmer-page .farmer-nav-links button {
+    font-size: 10px;
+  }
+
+  .farmer-page .farmer-main {
+    width: calc(100% - 14px);
+
+    margin: 14px auto;
+  }
+
+  .farmer-page .farmer-left {
+    min-height: 370px;
+
+    padding:
+      32px
+      20px
+      25px;
+  }
+
+  .farmer-page .farmer-left h1 {
+    font-size: 33px;
+  }
+
+  .farmer-page .left-description {
+    font-size: 12px;
+  }
+
+  .farmer-page .farmer-right {
+    padding:
+      27px
+      18px
+      32px;
+  }
+
+  .farmer-page .auth-container h2 {
+    font-size: 24px;
+  }
+
+  .farmer-page .form-group input {
+    height: 44px;
+
+    font-size: 12px;
+  }
+
+  .farmer-page .submit-button {
+    min-height: 45px;
+  }
+}
+
+
+/* ============================================================
+   ACCESSIBILITY
+   ============================================================ */
+
+.farmer-page button:focus-visible,
+.farmer-page a:focus-visible,
+.farmer-page input:focus-visible {
+  outline: 3px solid
+    rgba(68, 115, 75, 0.3);
+
+  outline-offset: 2px;
+}
+
+
+/* ============================================================
+   REDUCED MOTION
+   ============================================================ */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .farmer-page *,
+  .farmer-page *::before,
+  .farmer-page *::after {
+    animation: none !important;
+
+    transition: none !important;
+  }
+}

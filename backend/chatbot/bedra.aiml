@@ -1,0 +1,617 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="1.0">
+
+    <!-- ============================================================
+         BASIC GREETINGS
+    ============================================================ -->
+
+    <category>
+        <pattern>HELLO</pattern>
+        <template>
+            Hello! 👋 Welcome to Bedra FarmHub. How can I help you today?
+            You can ask me about products, orders, profiles, farmers,
+            payments, delivery, or contacting Admin.
+        </template>
+    </category>
+
+    <category>
+        <pattern>HI</pattern>
+        <template>
+            Hi! 👋 Welcome to Bedra FarmHub. What would you like help with?
+        </template>
+    </category>
+
+    <category>
+        <pattern>HEY</pattern>
+        <template>
+            Hey! 😊 How can I help you with Bedra FarmHub?
+        </template>
+    </category>
+
+    <category>
+        <pattern>HELP</pattern>
+        <template>
+            I can help you with:
+            1. Adding products
+            2. Changing your name
+            3. Updating your profile
+            4. Placing orders
+            5. Checking orders
+            6. Cancelling orders
+            7. Product approval
+            8. Farmer registration
+            9. Payments and delivery
+            10. Contacting Admin
+        </template>
+    </category>
+
+
+    <!-- ============================================================
+         ABOUT BEDRA FARM HUB
+    ============================================================ -->
+
+    <category>
+        <pattern>WHAT IS BEDRA FARMHUB</pattern>
+        <template>
+            Bedra FarmHub is a farmer-to-customer marketplace.
+            It helps farmers sell fresh products directly to customers
+            and helps customers purchase products directly from farmers.
+        </template>
+    </category>
+
+    <category>
+        <pattern>WHAT IS BEDRA AGRO CONNECT</pattern>
+        <template>
+            Bedra Agro Connect is a direct farmer-to-customer marketplace
+            where farmers can add their products and customers can browse,
+            compare and purchase fresh agricultural products.
+        </template>
+    </category>
+
+    <category>
+        <pattern>HOW DOES BEDRA FARMHUB WORK</pattern>
+        <template>
+            Farmers register and add their products.
+            Products submitted by farmers can go through Admin approval.
+            Once approved, customers can see the products, add them to the
+            cart and place orders.
+        </template>
+    </category>
+
+
+    <!-- ============================================================
+         CUSTOMER REGISTRATION / LOGIN
+    ============================================================ -->
+
+    <category>
+        <pattern>HOW DO I REGISTER</pattern>
+        <template>
+            Open the User Login or Registration page and enter your
+            required details such as your name, email, phone number and
+            password. Complete registration and then log in to your account.
+        </template>
+    </category>
+
+    <category>
+        <pattern>HOW DO I LOGIN</pattern>
+        <template>
+            Open the User Login page, enter your registered email and
+            password, and click Login.
+        </template>
+    </category>
+
+    <category>
+        <pattern>I FORGOT MY PASSWORD</pattern>
+        <template>
+            If you forgot your password, please contact Admin for help
+            or use the password recovery option if it is available in
+            your Bedra FarmHub version.
+        </template>
+    </category>
+
+
+    <!-- ============================================================
+         PROFILE
+    ============================================================ -->
+
+    <category>
+        <pattern>HOW DO I CHANGE MY NAME</pattern>
+        <template>
+            To change your name, open your User Profile page.
+            Find the name or full name field, enter your new name,
+            and save or update your profile.
+        </template>
+    </category>
+
+    <category>
+        <pattern>HOW CAN I CHANGE MY NAME</pattern>
+        <template>
+            Go to User Profile, edit your name or full name,
+            and click the Update or Save button.
+        </template>
+    </category>
+
+    <category>
+        <pattern>HOW DO I UPDATE MY PROFILE</pattern>
+        <template>
+            Open your User Profile page. Edit the information you want
+            to change, such as name, phone number or address, and then
+            save the changes.
+        </template>
+    </category>
+
+    <category>
+        <pattern>HOW DO I CHANGE MY PHONE NUMBER</pattern>
+        <template>
+            Open User Profile, edit your phone number and save the
+            updated information.
+        </template>
+    </category>
+
+    <category>
+        <pattern>HOW DO I CHANGE MY ADDRESS</pattern>
+        <template>
+            Open User Profile, update your delivery address and save
+            the changes. Your updated address can then be used when
+            placing orders.
+        </template>
+    </category>
+
+    <category>
+        <pattern>HOW DO I CHANGE MY EMAIL</pattern>
+        <template>
+            If your application allows email editing, open User Profile
+            and update your email. If the email field cannot be changed,
+            contact Admin for assistance.
+        </template>
+    </category>
+
+
+    <!-- ============================================================
+         BROWSING PRODUCTS
+    ============================================================ -->
+
+    <category>
+        <pattern>HOW DO I FIND PRODUCTS</pattern>
+        <template>
+            Open the Ecommerce page. You can browse the available
+            products and use the search box or category options to
+            find the product you need.
+        </template>
+    </category>
+
+    <category>
+        <pattern>HOW DO I SEARCH FOR A PRODUCT</pattern>
+        <template>
+            Open the Ecommerce page and enter the product name in the
+            search box. You can also use product categories to narrow
+            your search.
+        </template>
+    </category>
+
+    <category>
+        <pattern>WHAT PRODUCTS CAN I BUY</pattern>
+        <template>
+            Bedra FarmHub can provide categories such as Fresh Vegetables,
+            Fresh Fruits, Dairy Products and Organic Products, depending
+            on the products approved and available in the marketplace.
+        </template>
+    </category>
+
+
+    <!-- ============================================================
+         CUSTOMER CART
+    ============================================================ -->
+
+    <category>
+        <pattern>HOW DO I ADD A PRODUCT TO CART</pattern>
+        <template>
+            Open the Ecommerce page, find the product you want,
+            select the required quantity if available, and click
+            Add to Cart.
+        </template>
+    </category>
+
+    <category>
+        <pattern>HOW DO I BUY A PRODUCT</pattern>
+        <template>
+            Open Ecommerce, select a product and click Buy Now or
+            add the product to your cart. Then open the cart, check
+            your order details and proceed with placing the order.
+        </template>
+    </category>
+
+    <category>
+        <pattern>HOW DO I REMOVE A PRODUCT FROM CART</pattern>
+        <template>
+            Open your Cart, find the product you want to remove and
+            use the Remove or Delete option.
+        </template>
+    </category>
+
+    <category>
+        <pattern>HOW DO I CHANGE CART QUANTITY</pattern>
+        <template>
+            Open your Cart and use the quantity controls next to the
+            product to increase or decrease the quantity.
+        </template>
+    </category>
+
+
+    <!-- ============================================================
+         ORDERS
+    ============================================================ -->
+
+    <category>
+        <pattern>HOW DO I PLACE AN ORDER</pattern>
+        <template>
+            To place an order, select products from Ecommerce,
+            add them to your cart, open the cart, verify your
+            customer details and delivery address, and place the order.
+        </template>
+    </category>
+
+    <category>
+        <pattern>HOW DO I CHECK MY ORDERS</pattern>
+        <template>
+            Open your Orders section or User Profile order section
+            to view your previous and current orders and their status.
+        </template>
+    </category>
+
+    <category>
+        <pattern>WHERE IS MY ORDER</pattern>
+        <template>
+            You can check your order status from your Orders section.
+            Depending on the current stage, the order may show statuses
+            such as Pending, Confirmed, Processing or other available
+            delivery statuses.
+        </template>
+    </category>
+
+    <category>
+        <pattern>HOW DO I CANCEL MY ORDER</pattern>
+        <template>
+            Open your Orders section and check whether cancellation is
+            available for your order. If there is no cancellation option,
+            contact Admin for assistance.
+        </template>
+    </category>
+
+
+    <!-- ============================================================
+         PAYMENT
+    ============================================================ -->
+
+    <category>
+        <pattern>HOW DO I PAY</pattern>
+        <template>
+            Select your products, proceed to checkout and use the
+            payment method provided by the application. If you have
+            a payment problem, contact Admin.
+        </template>
+    </category>
+
+    <category>
+        <pattern>PAYMENT FAILED</pattern>
+        <template>
+            If your payment fails, first check your payment details
+            and try again. If the problem continues, contact Admin
+            with your order details.
+        </template>
+    </category>
+
+
+    <!-- ============================================================
+         DELIVERY
+    ============================================================ -->
+
+    <category>
+        <pattern>HOW DOES DELIVERY WORK</pattern>
+        <template>
+            After an order is placed, the order is processed through
+            the system. Delivery details and order status can be
+            checked from your Orders section.
+        </template>
+    </category>
+
+    <category>
+        <pattern>HOW LONG DOES DELIVERY TAKE</pattern>
+        <template>
+            Delivery time can depend on the farmer, product,
+            location and order processing. Please check your order
+            details or contact Admin for specific information.
+        </template>
+    </category>
+
+
+    <!-- ============================================================
+         FARMER REGISTRATION
+    ============================================================ -->
+
+    <category>
+        <pattern>HOW DO I BECOME A FARMER</pattern>
+        <template>
+            Open the Farmer Login or Farmer Registration page.
+            Enter your required farmer information such as full name,
+            farm name, email, phone number and password, then complete
+            the registration process.
+        </template>
+    </category>
+
+    <category>
+        <pattern>HOW DO I REGISTER AS A FARMER</pattern>
+        <template>
+            Go to Farmer Registration and enter your farmer details.
+            After successful registration, log in to access your
+            Farmer Dashboard.
+        </template>
+    </category>
+
+
+    <!-- ============================================================
+         FARMER - ADD PRODUCTS
+    ============================================================ -->
+
+    <category>
+        <pattern>HOW DO I ADD PRODUCTS</pattern>
+        <template>
+            If you are a farmer, open your Farmer Dashboard and go to
+            Add Product. Enter the product name, category, price,
+            unit and stock. You can also add the product image if
+            required. Then submit the product for Admin approval.
+        </template>
+    </category>
+
+    <category>
+        <pattern>HOW CAN I ADD A PRODUCT</pattern>
+        <template>
+            Farmer steps:
+            1. Login as Farmer.
+            2. Open Farmer Dashboard.
+            3. Select Add Product.
+            4. Enter product details.
+            5. Add or capture the product image if required.
+            6. Enter price and stock.
+            7. Submit the product.
+            8. Wait for Admin approval.
+        </template>
+    </category>
+
+    <category>
+        <pattern>HOW TO ADD PRODUCT</pattern>
+        <template>
+            Login as Farmer, open Add Product, enter the product
+            name, category, price, unit and stock, add the product
+            image if required, and submit it for approval.
+        </template>
+    </category>
+
+
+    <!-- ============================================================
+         FARMER - PRODUCT SCANNER
+    ============================================================ -->
+
+    <category>
+        <pattern>HOW DO I SCAN A PRODUCT</pattern>
+        <template>
+            If the Farmer Add Product page provides the scanner,
+            open Add Product, use the camera to capture the product
+            image, check the detected or entered product information,
+            complete the remaining details and submit the product.
+            The submitted product can then appear in Admin Products
+            for approval.
+        </template>
+    </category>
+
+    <category>
+        <pattern>HOW DOES PRODUCT SCANNER WORK</pattern>
+        <template>
+            The product scanner uses the camera to capture a product
+            image during product submission. The farmer can then
+            complete the product information and submit it.
+            The product is stored as a pending submission until
+            Admin reviews it.
+        </template>
+    </category>
+
+
+    <!-- ============================================================
+         PRODUCT APPROVAL
+    ============================================================ -->
+
+    <category>
+        <pattern>WHY IS MY PRODUCT NOT VISIBLE</pattern>
+        <template>
+            A farmer product may not appear in the customer marketplace
+            until it has been approved by Admin. Check your Farmer
+            Products page for the current approval status.
+        </template>
+    </category>
+
+    <category>
+        <pattern>HOW DOES PRODUCT APPROVAL WORK</pattern>
+        <template>
+            When a farmer submits a product, it can have a pending
+            status. Admin reviews the product and can approve or reject
+            it. Approved products can become available in the customer
+            marketplace.
+        </template>
+    </category>
+
+    <category>
+        <pattern>WHY WAS MY PRODUCT REJECTED</pattern>
+        <template>
+            Admin may reject a product if the submitted information,
+            image or product details do not meet the application's
+            requirements. Check the rejection reason if it is provided,
+            correct the information and submit again if supported.
+        </template>
+    </category>
+
+
+    <!-- ============================================================
+         FARMER PRODUCT MANAGEMENT
+    ============================================================ -->
+
+    <category>
+        <pattern>HOW DO I CHANGE PRODUCT PRICE</pattern>
+        <template>
+            Login as Farmer and open your Farmer Products section.
+            Find the product and use the available edit or update
+            option to change its price. Save the updated information.
+        </template>
+    </category>
+
+    <category>
+        <pattern>HOW DO I CHANGE PRODUCT STOCK</pattern>
+        <template>
+            Open Farmer Products, select the product you want to
+            update, change the stock quantity and save the changes.
+        </template>
+    </category>
+
+    <category>
+        <pattern>HOW DO I DELETE A PRODUCT</pattern>
+        <template>
+            Open Farmer Products and find the product you want to
+            remove. If the Delete option is available, use it and
+            confirm the deletion.
+        </template>
+    </category>
+
+
+    <!-- ============================================================
+         FARMER ORDERS
+    ============================================================ -->
+
+    <category>
+        <pattern>HOW DOES A FARMER SEE ORDERS</pattern>
+        <template>
+            Login as Farmer and open Farmer Orders from the Farmer
+            Dashboard. Orders related to your products can be viewed
+            there along with their available status information.
+        </template>
+    </category>
+
+    <category>
+        <pattern>HOW DO I CHECK FARMER ORDERS</pattern>
+        <template>
+            Open the Farmer Dashboard and select Farmer Orders.
+            You can view customer order information and order status
+            for orders related to your products.
+        </template>
+    </category>
+
+
+    <!-- ============================================================
+         FARMER REVENUE
+    ============================================================ -->
+
+    <category>
+        <pattern>HOW DO I CHECK MY REVENUE</pattern>
+        <template>
+            Login as Farmer and open Farmer Revenue from the dashboard.
+            The revenue section can show earnings calculated from
+            your orders.
+        </template>
+    </category>
+
+    <category>
+        <pattern>WHERE CAN I SEE MY REVENUE</pattern>
+        <template>
+            Open the Farmer Dashboard and select Revenue to view
+            your available sales and revenue information.
+        </template>
+    </category>
+
+
+    <!-- ============================================================
+         ADMIN
+    ============================================================ -->
+
+    <category>
+        <pattern>HOW DO I CONTACT ADMIN</pattern>
+        <template>
+            Click Chat with Admin in this chatbot.
+            Your message will be sent to the Bedra FarmHub Admin
+            conversation.
+        </template>
+    </category>
+
+    <category>
+        <pattern>CHAT WITH ADMIN</pattern>
+        <template>
+            You can click the Chat with Admin button below the
+            chatbot messages to start a conversation with Admin.
+        </template>
+    </category>
+
+    <category>
+        <pattern>WHAT IS THE ADMIN EMAIL</pattern>
+        <template>
+            The Bedra FarmHub Admin email is admin@bedrafarmhub.com.
+        </template>
+    </category>
+
+
+    <!-- ============================================================
+         LOGOUT
+    ============================================================ -->
+
+    <category>
+        <pattern>HOW DO I LOGOUT</pattern>
+        <template>
+            Open the account menu or profile menu and select Logout.
+            This will end your current account session.
+        </template>
+    </category>
+
+
+    <!-- ============================================================
+         THANK YOU / GOODBYE
+    ============================================================ -->
+
+    <category>
+        <pattern>THANK YOU</pattern>
+        <template>
+            You're welcome! 😊 I'm happy to help with Bedra FarmHub.
+        </template>
+    </category>
+
+    <category>
+        <pattern>THANKS</pattern>
+        <template>
+            You're welcome! 🌱
+        </template>
+    </category>
+
+    <category>
+        <pattern>BYE</pattern>
+        <template>
+            Goodbye! 👋 Have a great day and enjoy Bedra FarmHub.
+        </template>
+    </category>
+
+
+    <!-- ============================================================
+         DEFAULT RESPONSE
+    ============================================================ -->
+
+    <category>
+        <pattern>*</pattern>
+        <template>
+            I'm sorry, I couldn't understand that.
+            You can ask me:
+            - How do I add products?
+            - How do I change my name?
+            - How do I update my profile?
+            - How do I place an order?
+            - How do I check my orders?
+            - How do I become a farmer?
+            - How does product approval work?
+            - How do I contact Admin?
+        </template>
+    </category>
+
+</aiml>
